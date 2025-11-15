@@ -1,0 +1,169 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #E8F3FF;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    color: #124E72;
+    padding-left: 15px;
+    font-size: 15px;
+}
+
+header input {
+    margin-left: 650px;
+    padding: 10px;
+    outline: none;
+    border: solid 1px #0052B4;
+    border-radius: 5px;
+    width: 250px;
+    height: 10px;
+}
+
+main .nav {
+     background-color: #0052B4;
+     border-radius: 5px;
+     color: white;
+}
+
+main .nav div {
+    margin-top: 20px;
+    padding: 15px;
+}
+
+main div a {
+    margin-left: 75px;
+    font-weight: bold;
+}
+
+main .nav div:hover {
+    background-color: rgb(20, 20, 132);
+    color: white;
+}
+
+main .main {
+    background-color: #0052B4;
+    display: flex;
+    padding: 20px;
+    border-radius: 5px;
+    color: white;
+}
+
+.main p {
+    margin-top: 20px;
+}
+
+#foto {
+    width: 500px;
+}
+
+#foto img  {
+    margin-top: 20px;
+    margin-left: 100px;
+    border-radius: 150px;
+    width: 100px;
+    height: 100px;
+    border: 3px solid white;
+}
+
+main .aside {
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+main .aside img {
+    padding-top: 30px;
+}
+
+main .section1 {
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+main .section1 div {
+    background-color: #F0F7FF;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 15px;
+}
+
+main .section1 p {
+    color: #0052B4;
+    margin-top: 7px;
+}
+
+main .section2 {
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+main .section2 div {
+    background-color: #F0F7FF;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 15px;
+}
+
+main .section2 div p {
+    color: #0052B4;
+    margin-top: 7px;
+    font-weight: bold;}
+
+main .footer {
+    background-color: white;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+main .footer div {
+    background-color: #F0F7FF;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 25px;
+    display: flex;
+}
+
+main .footer div p {
+    color: black;
+    margin-left: 5px;
+}
+
+main .footer div a {
+    color: #0052B4;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+main {
+    display: grid;
+    gap: 15px;
+    padding: 10px;
+    margin-top: 10px;
+    grid-template-areas: 
+    'nav main main main'
+    'nav aside section1 section2'
+    'nav footer footer footer';
+    grid-template-columns: 1.7fr 2fr 1.2fr 1.8fr;
+    grid-template-rows: 1fr 1.9fr 1.5fr; 
+}
+
+.nav {grid-area: nav;}
+.main {grid-area: main;}
+.aside {grid-area: aside;}
+.section1 {grid-area: section1;}
+.section2 {grid-area: section2;}
+.footer {grid-area: footer;}
+
+
+
+
+
